@@ -259,9 +259,9 @@ A suíte possui 29 testes, incluindo os 20 de RF01–RF06. Os casos cobrem gera�
 
 ### 9.3 Vídeo e entrega no AVA
 
-- **Demonstração em vídeo** — em até cinco minutos, demonstre a execução, explique o ambiente, apresente as branches e o Kanban e comente uma decisão técnica e uma oportunidade de melhoria.
-- **Link público do vídeo** — publique o vídeo e confira o acesso pela URL pública.
-- **Submissão no AVA** — disponibilize os links do repositório público e do vídeo no AVA e confira o recebimento.
+- **Demonstração em vídeo** — a apresentação acadêmica terá duração máxima de cinco minutos e contemplará a execução real do SalesInsight PY, o ambiente de desenvolvimento, a organização das branches e do Kanban, além da explicação de uma decisão técnica e de uma oportunidade de melhoria.
+- **Link público do vídeo** — a gravação será disponibilizada por meio de um link público, permitindo o acesso à demonstração e à apresentação dos resultados do projeto.
+- **Submissão no AVA** — a entrega acadêmica reunirá os links do repositório público no GitHub e do vídeo de demonstração, conforme os critérios estabelecidos pelo SCTEC/SENAI.
 
 Ferramentas de IA foram utilizadas como apoio à implementação, à revisão da documentação e à verificação técnica.
 
